@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Login App</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="home-container">
+        <div class="welcome-section">
+            <div class="welcome-icon">🌼</div>
+            <h1>Bem-vindo!</h1>
+            <p>Você fez login com sucesso em nossa aplicação.</p>
+        </div>
+        
+        <div class="user-info">
+            <p id="userEmail" class="user-email"></p>
+        </div>
+        
+        <div class="actions-section">
+            <ion-button expand="block" class="logout-btn" onclick="handleLogout()">
+                <ion-icon name="log-out-outline" slot="start"></ion-icon>
+                Sair
+            </ion-button>
+        </div>
+    </div>
+
+    <ion-toast></ion-toast>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
